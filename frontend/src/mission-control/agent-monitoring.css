@@ -1,0 +1,38 @@
+.mc-agent-overview { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-inline-start: auto; }
+.mc-agent-overview > span { color: var(--mc-muted); }
+.workspace-theme .mc-agent-overview button { min-height: 26px; padding: 2px 5px; color: #ffc1b9; background: #382825; border-color: #72534a; font-size: 11px; }
+.mc-agent-inspector { display: grid; gap: 7px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--mc-border); }
+.mc-agent-inspector h4 { margin: 0; color: var(--mc-text); }
+.mc-agent-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:5px 8px; }
+.mc-agent-badge { display: inline-flex; gap: 5px; align-items: center; color: var(--mc-agent-tone); font-size: 11px; }
+.mc-agent-facts { margin: 0; }
+.mc-agent-receipts dd { font-variant-numeric:tabular-nums; }
+.mc-agent-actions { display: grid; gap: 5px; }
+.workspace-theme .mc-agent-actions button { min-height: 40px; padding: 4px 8px; font-size: 11px; }
+.mc-agent-code code { display: block; margin-bottom: 4px; overflow-wrap: anywhere; color: var(--mc-accent); user-select: all; }
+.mc-agent-history { max-height: 180px; overflow: auto; padding-left: 16px; }
+.mc-agent-history small { display: block; }
+.mc-agent-error { color: #ffc1b9; }
+.mc-node .mc-agent-pin {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  display: grid;
+  width: 14px;
+  height: 14px;
+  place-content: center;
+  border-radius: 4px;
+  background: #182019;
+  color: var(--mc-agent-tone);
+  font: 700 10px/1.1 system-ui, sans-serif;
+}
+.mc-twin-seat .mc-agent-pin { margin-inline-start: auto; color: var(--mc-agent-tone); }
+.mc-telemetry-signal { padding:10px; border:1px solid var(--mc-border); border-radius:9px; background:var(--mc-raised); }
+.mc-telemetry-signal>div:not(.mc-telemetry-chart) { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px; }
+.mc-telemetry-signal b { color:var(--ops-mint); font:650 20px var(--mc-mono); }
+.mc-telemetry-signal[data-live="false"] b { color:var(--mc-muted); }
+.mc-telemetry-chart { height:42px; display:flex; justify-content:flex-end; align-items:flex-end; gap:3px; margin:5px 0; border-bottom:1px solid var(--mc-border); }
+.mc-telemetry-chart i { height:var(--cpu-height); flex:0 1 8%; min-width:3px; background:var(--ops-mint); border-radius:3px 3px 0 0; }
+.mc-telemetry-signal[data-live="false"] .mc-telemetry-chart { opacity:.45; }
+.mc-ram-signal { margin-top:8px; }
+.mc-ram-signal progress { width:100%; height:7px; accent-color:var(--ops-blue); }

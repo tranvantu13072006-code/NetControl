@@ -1,0 +1,21 @@
+{
+  "name": "netcontrol",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NetControl — nền tảng quản lý kết nối máy trạm, Phase 0–1",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start": "node tools/release.mjs start",
+    "check": "node tools/release.mjs check",
+    "test": "node tools/release.mjs test",
+    "build": "npm run build --workspace frontend",
+    "test:assistant": "node --test backend/test/assistant.test.js backend/test/assistantAdapter.test.js backend/test/assistantGroq.test.js backend/test/assistantFailover.test.js backend/test/vtuu.test.js backend/test/spatialAssistant.test.js",
+    "check:assistant": "node backend/tools/assistant-kb-check.mjs"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

@@ -1,0 +1,1924 @@
+{
+  "$schema": "./knowledge.schema.v1.json",
+  "schemaVersion": 1,
+  "datasetVersion": 1,
+  "normalizedAt": "2026-11-29T00:00:00.000Z",
+  "sourceRepository": {
+    "path": "../netcontrol",
+    "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+    "verification": "git-head-and-source-blob-checked"
+  },
+  "verificationScope": "Source files, committed revision, SHA-256 hashes and literal locators were checked. This does not verify every prose claim or constitute human review or business-policy approval.",
+  "reviewStatus": "source-checked-human-review-pending",
+  "humanApproved": false,
+  "buildInputs": [
+    {
+      "file": "../netcontrol-ai-r2a/knowledge.mjs",
+      "sha256": "49afb77f1c9f1de9037faca05481d71cb35d96cc4389954113a8949c4b4f2a9c"
+    },
+    {
+      "file": "../netcontrol-ai3/core.mjs",
+      "sha256": "cca72c37df28105a58bc014bc5500cb9752eee7e95147edcdf62f2aa8bfddd46"
+    },
+    {
+      "file": "kb/rag-additions.v1.json",
+      "sha256": "7413506e12135bbc3685b2180c4c4e3aef92d17ffbeef803d273ca7a936ecb69"
+    }
+  ],
+  "counts": {
+    "total": 46,
+    "public": 42,
+    "adminOnly": 4
+  },
+  "entries": [
+    {
+      "id": "session-clock",
+      "title": "Xem đồng hồ phiên",
+      "topic": "session",
+      "content": "Chọn Thời gian còn lại. Mốc hết hạn được máy chủ xác nhận, giao diện hiển thị thời gian còn lại.",
+      "aliases": [
+        "đồng hồ phiên",
+        "coi đồng hồ",
+        "đếm ngược",
+        "xem giờ chơi",
+        "thoi gian con lai",
+        "tg còn"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Thời gian còn lại"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Thời gian còn lại",
+        "line": 95,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "session-extension",
+      "title": "Gia hạn phiên chơi",
+      "topic": "session",
+      "content": "Chọn Gia hạn, xem gói đang bán và gửi yêu cầu để nhân viên xác nhận.",
+      "aliases": [
+        "gia hạn",
+        "thêm thời lượng",
+        "nối lượt",
+        "mua thêm giờ",
+        "kéo dài phiên",
+        "gia hann"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Gia hạn thế nào"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Gia hạn thế nào",
+        "line": 96,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "session-none",
+      "title": "Chưa có phiên tại máy",
+      "topic": "session",
+      "content": "Tính năng xem giờ cần một phiên đang chạy tại đúng máy của tài khoản. Khi chưa có phiên, hệ thống báo chưa có phiên.",
+      "aliases": [
+        "chưa có phiên",
+        "không có lượt",
+        "chưa bắt đầu",
+        "chưa mở phiên",
+        "vào ghế chưa chơi"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Bạn chưa có phiên đang chạy tại máy này"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Bạn chưa có phiên đang chạy tại máy này",
+        "line": 222,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "session-source",
+      "title": "Nguồn thời gian chơi",
+      "topic": "session",
+      "content": "Dùng thời gian và mốc hết hạn từ máy chủ. Hỗ trợ không tính thời gian theo giờ máy khách hoặc nội dung chat.",
+      "aliases": [
+        "nguồn giờ",
+        "server tính giờ",
+        "giờ dựa trên đâu",
+        "mốc hết hạn",
+        "giờ máy chủ"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "session.expiresAt-Date.now()"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "session.expiresAt-Date.now()",
+        "line": 224,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "session-extension-screen",
+      "title": "Mở màn hình chọn gói gia hạn",
+      "topic": "session",
+      "content": "Hành động Gia hạn phiên dẫn đến màn chọn gói, nơi bạn kiểm tra thông tin rồi gửi yêu cầu.",
+      "aliases": [
+        "màn gia hạn",
+        "tab gia hạn",
+        "chọn gói nối giờ",
+        "nơi mua tiếp"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "destination:'extensions'"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "destination:'extensions'",
+        "line": 225,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-history",
+      "title": "Tìm đơn đồ ăn đã đặt",
+      "topic": "order",
+      "content": "Mở Dịch vụ và chọn Kiểm tra đơn để xem tiến độ các đơn thuộc tài khoản của bạn.",
+      "aliases": [
+        "đơn của tôi",
+        "lịch sử món đã gọi",
+        "đơn đồ ăn",
+        "tra món đã mua",
+        "order cũ"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Kiểm tra đơn thế nào"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Kiểm tra đơn thế nào",
+        "line": 98,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-place",
+      "title": "Đặt món từ menu",
+      "topic": "order",
+      "content": "Vào Dịch vụ, thêm món vào giỏ, xem lại lựa chọn và thông tin đơn trước khi gửi.",
+      "aliases": [
+        "đặt món",
+        "giỏ hàng",
+        "thêm món",
+        "đặt nước",
+        "mua đồ ăn",
+        "tạo order"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Đặt đồ ăn thế nào"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Đặt đồ ăn thế nào",
+        "line": 97,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-menu",
+      "title": "Xem menu dịch vụ",
+      "topic": "order",
+      "content": "Mở Dịch vụ để xem danh mục món đang bán. Menu và giá hiện hành lấy từ danh mục của hệ thống.",
+      "aliases": [
+        "xem menu",
+        "thực đơn",
+        "danh mục món",
+        "menu dịch vụ",
+        "bảng món"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/orders.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "app.get('/api/products'"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/orders.js",
+        "locator": "app.get('/api/products'",
+        "line": 63,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "7f84783aff252f04e5db937786511fba67c49c83d65c3d933757d7f78c540442",
+        "gitBlobSha256": "8b092442e140c11c8f96b6f089a3607646a98b8b47756f61d92292939832fe9a",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-status",
+      "title": "Cách xem tiến độ đơn",
+      "topic": "order",
+      "content": "Chọn Kiểm tra đơn trong Hỗ trợ. Kiểm tra đúng đơn của mình trước khi xem trạng thái.",
+      "aliases": [
+        "tiến độ đơn",
+        "trạng thái món",
+        "quy trình theo dõi đơn",
+        "đơn tới bước nào",
+        "tracking đơn"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "xem tiến độ đơn hàng của bạn"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "xem tiến độ đơn hàng của bạn",
+        "line": 98,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-followup",
+      "title": "Cách nhắc đơn đang chờ",
+      "topic": "order",
+      "content": "Dùng Nhắc đơn nếu đơn đang trong trạng thái cho phép. Yêu cầu được chuyển cho nhân viên.",
+      "aliases": [
+        "nhắc đơn",
+        "nhắc bếp",
+        "lời nhắc đơn",
+        "order lâu"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "FOLLOW_UP_ORDER"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "FOLLOW_UP_ORDER",
+        "line": 239,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-finished",
+      "title": "Đơn đã kết thúc",
+      "topic": "order",
+      "content": "Hành động Nhắc đơn không áp dụng khi đơn đã kết thúc. Chọn Gặp nhân viên nếu cần hỗ trợ.",
+      "aliases": [
+        "đơn xong",
+        "đơn kết thúc",
+        "nhắc đơn đã xong"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Đơn đã kết thúc"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Đơn đã kết thúc",
+        "line": 244,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "order-owner",
+      "title": "Quyền xem thông tin đơn",
+      "topic": "order",
+      "content": "Chỉ truy cập trạng thái của đơn thuộc tài khoản đang xác thực.",
+      "aliases": [
+        "quyền xem đơn",
+        "đơn ai xem được",
+        "đơn thuộc tài khoản",
+        "riêng tư đơn"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "ownedOrder"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "ownedOrder",
+        "line": 207,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "payment-demo",
+      "title": "Thanh toán DEMO và mã QR thử nghiệm",
+      "topic": "payment",
+      "content": "Thanh toán DEMO chỉ dùng để trình diễn. Vui lòng không chuyển tiền thật.",
+      "aliases": [
+        "thanh toán demo",
+        "qr giả lập",
+        "qr thử nghiệm",
+        "mã vuông",
+        "ck ảo",
+        "không chuyển tiền thật"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Thanh toán DEMO chỉ dùng để trình diễn"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Thanh toán DEMO chỉ dùng để trình diễn",
+        "line": 99,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "payment-status",
+      "title": "Cách kiểm tra trạng thái thanh toán",
+      "topic": "payment",
+      "content": "Chọn Thanh toán trong Hỗ trợ rồi chọn đơn thuộc tài khoản. Trạng thái DEMO được ghi rõ.",
+      "aliases": [
+        "trạng thái thanh toán",
+        "xem giao dịch",
+        "kiểm tra thanh toán",
+        "tiến độ nạp"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "CHECK_PAYMENT_STATUS"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "CHECK_PAYMENT_STATUS",
+        "line": 239,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "payment-admin",
+      "title": "Yêu cầu xác nhận hoặc hoàn tiền",
+      "topic": "payment",
+      "content": "Gặp nhân viên để trao đổi về giao dịch. Trợ lý khách hàng không tự xác nhận thanh toán hoặc hoàn tiền.",
+      "aliases": [
+        "ai duyệt thanh toán",
+        "quyền xác nhận thanh toán",
+        "ai xác nhận giao dịch",
+        "hỗ trợ thanh toán"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/supportPolicy.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "confirm payment"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "backend/src/supportPolicy.js",
+        "locator": "confirm payment",
+        "line": 2,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "gitBlobSha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "machine-pricing",
+      "title": "Tìm bảng giá gói theo máy",
+      "topic": "machine",
+      "content": "Chọn Cấu hình máy để xem gói và giá đang áp dụng cho vị trí. Gói niêm yết có thể thay đổi.",
+      "aliases": [
+        "bảng giá",
+        "giá theo khu",
+        "giá máy",
+        "chi phí gói",
+        "giá giờ",
+        "phí giờ"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Xem giá theo cụm ở đâu"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Xem giá theo cụm ở đâu",
+        "line": 94,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "machine-config",
+      "title": "Xem cấu hình máy",
+      "topic": "machine",
+      "content": "Dùng Cấu hình máy để đọc cấu hình khai báo và gói được công bố cho ghế hiện tại.",
+      "aliases": [
+        "cấu hình máy",
+        "spec máy",
+        "thông số pc",
+        "cấu hình khai báo"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Cấu hình khai báo"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Cấu hình khai báo",
+        "line": 230,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "machine-no-price",
+      "title": "Máy chưa có cấu hình công bố",
+      "topic": "machine",
+      "content": "Nếu máy chưa có cấu hình công bố, phần hỗ trợ sẽ báo trạng thái này. Hỏi nhân viên khi cần thêm chi tiết.",
+      "aliases": [
+        "chưa có cấu hình",
+        "không thấy giá",
+        "thiếu cấu hình công bố"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Vị trí này chưa có cấu hình được công bố"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Vị trí này chưa có cấu hình được công bố",
+        "line": 230,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "machine-public",
+      "title": "Xem danh sách máy công khai",
+      "topic": "machine",
+      "content": "Giao diện phòng máy sử dụng danh sách máy công khai. Việc chuyển phiên cần luồng xác thực riêng.",
+      "aliases": [
+        "danh sách máy",
+        "sơ đồ phòng",
+        "vị trí máy",
+        "map phòng"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/server.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "/api/public/machines"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/server.js",
+        "locator": "/api/public/machines",
+        "line": 119,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "37d6872d23adb17421845724b96396958e0bb98ae8c72064088fc5dddf7ca734",
+        "gitBlobSha256": "5202af351314ee3a8495f1b4946aecc1f8126716017d3c110ecaa278c4d65862",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-start",
+      "title": "Chọn loại báo cáo sự cố",
+      "topic": "incident",
+      "content": "Chọn đúng loại sự cố trong Hỗ trợ và mô tả hiện tượng để nhân viên kiểm tra đúng máy và phiên.",
+      "aliases": [
+        "cách báo lỗi",
+        "phiếu kỹ thuật",
+        "báo sự cố",
+        "ghi nhận lỗi máy",
+        "điền mẫu lỗi"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Máy giật hoặc mất mạng thì sao"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Máy giật hoặc mất mạng thì sao",
+        "line": 100,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-lag",
+      "title": "Báo giật, lag hoặc treo máy",
+      "topic": "incident",
+      "content": "Chọn Máy giật / lag, thêm hiện tượng quan sát được trước khi gửi báo cáo.",
+      "aliases": [
+        "máy giật",
+        "fps tụt",
+        "treo máy",
+        "đơ máy",
+        "lag",
+        "khựng hình",
+        "khung hình"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Máy giật / lag"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "locator": "Máy giật / lag",
+        "line": 17,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "gitBlobSha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-network",
+      "title": "Báo sự cố kết nối mạng",
+      "topic": "incident",
+      "content": "Chọn loại Kết nối mạng khi hiện tượng liên quan mất mạng, chập chờn hoặc không kết nối được.",
+      "aliases": [
+        "mất mạng",
+        "wifi rớt",
+        "ping cao",
+        "pingg",
+        "rớt mạng",
+        "dây mạng",
+        "internet chập chờn"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Kết nối mạng"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "locator": "Kết nối mạng",
+        "line": 15,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "gitBlobSha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-peripheral",
+      "title": "Báo lỗi chuột, phím hoặc tai nghe",
+      "topic": "incident",
+      "content": "Chọn Thiết bị ngoại vi. Mô tả thiết bị bị lỗi để nhân viên kiểm tra.",
+      "aliases": [
+        "hỏng chuột",
+        "tai nghe",
+        "phím space",
+        "bàn phím",
+        "con trỏ",
+        "mic",
+        "headphone",
+        "cổng jack"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Thiết bị ngoại vi"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "locator": "Thiết bị ngoại vi",
+        "line": 15,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "gitBlobSha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-existing",
+      "title": "Máy đã chờ được kiểm tra",
+      "topic": "incident",
+      "content": "Khi máy đã có sự cố mở, giao diện báo máy đang chờ nhân viên kiểm tra. Có thể xem lựa chọn đổi máy hoặc gặp nhân viên.",
+      "aliases": [
+        "bị trùng báo cáo",
+        "đã báo trước",
+        "máy chờ kiểm tra",
+        "phiếu sự cố đang mở"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Máy đang chờ nhân viên kiểm tra"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Máy đang chờ nhân viên kiểm tra",
+        "line": 263,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-session",
+      "title": "Phiên sau khi gửi báo cáo",
+      "topic": "incident",
+      "content": "Ghi nhận sự cố không tự kết thúc phiên. Hệ thống có thể gợi ý mở luồng đổi máy hoặc gặp nhân viên.",
+      "aliases": [
+        "báo lỗi có mất giờ",
+        "phiên sau khi báo",
+        "giờ còn sau báo cáo"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Phiên của bạn vẫn chạy"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Phiên của bạn vẫn chạy",
+        "line": 270,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "incident-limit",
+      "title": "Gửi nhiều báo cáo",
+      "topic": "incident",
+      "content": "Nếu hệ thống báo bạn đã gửi nhiều báo cáo, chọn Gặp nhân viên để tiếp tục trao đổi.",
+      "aliases": [
+        "gửi nhiều báo cáo",
+        "giới hạn báo lỗi",
+        "không gửi thêm phiếu"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "SUPPORT_REPORT_COOLDOWN"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "SUPPORT_REPORT_COOLDOWN",
+        "line": 265,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-process",
+      "title": "Quy trình đổi máy",
+      "topic": "transfer",
+      "content": "Chọn Đổi máy để xem vị trí phù hợp. Nhân viên sẽ duyệt trước khi chuyển phiên.",
+      "aliases": [
+        "quy trình đổi máy",
+        "cách chuyển ghế",
+        "điều kiện dời máy",
+        "đổi máy giữ giờ",
+        "mang session qua seat",
+        "pc khác giữ lượt"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Đổi máy thế nào"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Đổi máy thế nào",
+        "line": 101,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-candidates",
+      "title": "Cách xem máy thay thế",
+      "topic": "transfer",
+      "content": "Mở Đổi máy để xem các máy phù hợp. Lựa chọn đánh giá lại ở thời điểm gửi yêu cầu.",
+      "aliases": [
+        "xem máy thay thế",
+        "tìm ghế trống",
+        "máy đề xuất",
+        "ghế khác",
+        "ứng viên chuyển"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "REQUEST_PC_CHANGE"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "REQUEST_PC_CHANGE",
+        "line": 258,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-destination",
+      "title": "Điều kiện tại máy đích",
+      "topic": "transfer",
+      "content": "Đăng nhập tại máy phù hợp và kiểm tra lại trước khi gửi yêu cầu. Máy đích phải qua kiểm tra của hệ thống.",
+      "aliases": [
+        "đăng nhập máy đích",
+        "máy đích",
+        "kiểm tra máy mới",
+        "điều kiện ghế đích"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Đăng nhập tại máy phù hợp"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Đăng nhập tại máy phù hợp",
+        "line": 276,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-pending",
+      "title": "Yêu cầu đổi máy đang chờ",
+      "topic": "transfer",
+      "content": "Sau khi gửi, yêu cầu chuyển máy chờ nhân viên duyệt. Gửi lại cùng yêu cầu không tạo thêm chuyển phiên.",
+      "aliases": [
+        "đang chờ duyệt đổi ghế",
+        "yêu cầu chờ",
+        "đổi máy pending",
+        "chờ nhân viên duyệt"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Yêu cầu chuyển máy đang chờ nhân viên duyệt"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Yêu cầu chuyển máy đang chờ nhân viên duyệt",
+        "line": 283,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-admin",
+      "title": "Ai duyệt đổi máy",
+      "topic": "transfer",
+      "content": "Quản trị viên xử lý yêu cầu chuyển máy trong bộ phận hỗ trợ. Tin nhắn chat không tự chuyển phiên.",
+      "aliases": [
+        "ai duyệt đổi máy",
+        "quyền chuyển phiên",
+        "admin duyệt đổi ghế"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "/api/admin/support/transfers/:id"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "/api/admin/support/transfers/:id",
+        "line": 398,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "staff-contact",
+      "title": "Gặp nhân viên",
+      "topic": "staff",
+      "content": "Chọn Gặp nhân viên hoặc gửi mô tả sự cố trong cuộc trò chuyện. Khi trao đổi, chỉ cung cấp thông tin cần thiết.",
+      "aliases": [
+        "gặp nhân viên",
+        "liên hệ admin",
+        "gặp quầy",
+        "hỏi người thật",
+        "trực ca",
+        "chăm sóc khách"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "database/migrations/014_smart_support.sql",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Liên hệ nhân viên thế nào"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "database/migrations/014_smart_support.sql",
+        "locator": "Liên hệ nhân viên thế nào",
+        "line": 102,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "gitBlobSha256": "b708358f05565a28a038237f32b31f2fd923c9d35d930f362b775b43da8fdd01",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "staff-takeover",
+      "title": "Nhân viên tiếp nhận hội thoại",
+      "topic": "staff",
+      "content": "Khi quản trị viên đã tiếp nhận, tin nhắn tiếp tục tới nhân viên theo luồng trao đổi hiện tại.",
+      "aliases": [
+        "admin tiếp nhận",
+        "takeover",
+        "nhân viên nhận chat",
+        "ai đang nói chuyện"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "current.state === 'ADMIN_ACTIVE'"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "current.state === 'ADMIN_ACTIVE'",
+        "line": 109,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "staff-chat-history",
+      "title": "Lịch sử chat với nhân viên",
+      "topic": "staff",
+      "content": "Cuộc trò chuyện hiển thị lịch sử nhắn tin. Sử dụng cùng cuộc trò chuyện để cung cấp thêm ngữ cảnh cho người xử lý.",
+      "aliases": [
+        "lịch sử chat",
+        "tin nhắn cũ",
+        "xem hội thoại",
+        "tin nhắn với admin"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/components/ChatPanel.jsx",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Lịch sử trò chuyện"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/components/ChatPanel.jsx",
+        "locator": "Lịch sử trò chuyện",
+        "line": 139,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "4e630a00f94f5b6731eb9d54f1aa2f355be89d73d8c92f4f06655449f6850b02",
+        "gitBlobSha256": "4e630a00f94f5b6731eb9d54f1aa2f355be89d73d8c92f4f06655449f6850b02",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "staff-closed",
+      "title": "Hội thoại đã đóng",
+      "topic": "staff",
+      "content": "Khi hồ sơ hỗ trợ đã đóng, chọn Gặp nhân viên để bắt đầu yêu cầu mới.",
+      "aliases": [
+        "chat đóng",
+        "hồ sơ đã đóng",
+        "mở lại cuộc trò chuyện"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "SUPPORT_CASE_CLOSED"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "SUPPORT_CASE_CLOSED",
+        "line": 158,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "faq-where",
+      "title": "Tìm câu hỏi thường gặp",
+      "topic": "general",
+      "content": "Mở Hỗ trợ và chọn Câu hỏi thường gặp. Chỉ các mục đã công bố mới được hiển thị.",
+      "aliases": [
+        "mục faq",
+        "faq ở đâu",
+        "câu hỏi thường gặp",
+        "trang hướng dẫn"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Chọn chủ đề để xem hướng dẫn đã duyệt"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Chọn chủ đề để xem hướng dẫn đã duyệt",
+        "line": 234,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "faq-published",
+      "title": "FAQ đang được công bố",
+      "topic": "general",
+      "content": "Giao diện Hỗ trợ tra câu trả lời đã bật theo ID. Nội dung chưa được công bố không xuất hiện cho khách.",
+      "aliases": [
+        "faq đã duyệt",
+        "faq công khai",
+        "tri thức công bố",
+        "bản hướng dẫn public"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Chủ đề chưa được công bố"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "Chủ đề chưa được công bố",
+        "line": 236,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "action-availability",
+      "title": "Dùng chức năng Hỗ trợ",
+      "topic": "general",
+      "content": "Hỗ trợ có thao tác riêng cho phiên, đơn hàng, máy và liên hệ nhân viên. Các mục phụ thuộc phiên có thể yêu cầu bắt đầu phiên.",
+      "aliases": [
+        "quick actions",
+        "nút thao tác",
+        "công cụ hỗ trợ",
+        "nút nhanh"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "CHECK_SESSION_TIME"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/components/SmartSupport.jsx",
+        "locator": "CHECK_SESSION_TIME",
+        "line": 18,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "gitBlobSha256": "e0abb1e9c7683ba435a134d9fc205375aa265bc5ea87beefb70c2b815aed1d7f",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "support-scope",
+      "title": "Phạm vi trợ lý NetControl",
+      "topic": "general",
+      "content": "Trợ lý hỗ trợ phiên, máy trạm và dịch vụ NetControl. Nếu câu hỏi ngoài phạm vi, chọn hành động phù hợp hoặc gặp nhân viên.",
+      "aliases": [
+        "bot làm được gì",
+        "chức năng bot",
+        "phạm vi hỗ trợ",
+        "trợ lý giúp gì"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/supportPolicy.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Mình hỗ trợ phiên, máy trạm và dịch vụ NetControl"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "backend/src/supportPolicy.js",
+        "locator": "Mình hỗ trợ phiên, máy trạm và dịch vụ NetControl",
+        "line": 16,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "gitBlobSha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "support-private",
+      "title": "Bảo vệ thông tin riêng",
+      "topic": "general",
+      "content": "Không chia sẻ mật khẩu hoặc khóa xác thực trong chat. Nội dung quản trị cần đúng quyền và luồng nghiệp vụ.",
+      "aliases": [
+        "an toàn thông tin",
+        "quyền riêng tư",
+        "mật khẩu trong chat",
+        "thông tin nội bộ"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/supportPolicy.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "Yêu cầu này cần quyền quản trị"
+      },
+      "authorityType": "source-only",
+      "evidence": {
+        "file": "backend/src/supportPolicy.js",
+        "locator": "Yêu cầu này cần quyền quản trị",
+        "line": 11,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "gitBlobSha256": "d45d9d6e7820c3048438884aa76dd15ee451090769e6dcc0f2522e3432f6dfb8",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "admin-revenue",
+      "title": "Đọc báo cáo tài chính",
+      "topic": "admin",
+      "content": "Phân biệt giá gói phiên, khoản gia hạn và tiền đơn được xác nhận DEMO. Main chưa có ledger thu tiền phiên.",
+      "aliases": [],
+      "audience": [
+        "admin"
+      ],
+      "capabilities": [
+        "analytics.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/finance.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "app.get('/api/admin/finance', auth.middleware('admin')"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/finance.js",
+        "locator": "app.get('/api/admin/finance', auth.middleware('admin')",
+        "line": 8,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "1d98665148113096457d742ff64818ecbd77cffe20a81e217aa1d814f398adb8",
+        "gitBlobSha256": "2e9ebb1a7ac280b7823e667f62c25b0ca6296960cfedbd87ceacffcd1229e554",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "admin-analytics",
+      "title": "Phân tích theo khoảng ngày",
+      "topic": "admin",
+      "content": "Analytics Main hỗ trợ khoảng tối đa 30 ngày theo cohort tạo, chi phí vận hành chưa được hỗ trợ.",
+      "aliases": [],
+      "audience": [
+        "admin"
+      ],
+      "capabilities": [
+        "analytics.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/analytics.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "capabilities:{sessionCollection:false,operatingExpenses:false"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/analytics.js",
+        "locator": "capabilities:{sessionCollection:false,operatingExpenses:false",
+        "line": 25,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "7519aa406e85bb67f83e573a9973de1cde7529c1e624711cdc402abd7ae69928",
+        "gitBlobSha256": "7519aa406e85bb67f83e573a9973de1cde7529c1e624711cdc402abd7ae69928",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "admin-incident",
+      "title": "Điều hành sự cố",
+      "topic": "admin",
+      "content": "Admin xử lý sự cố và yêu cầu đổi máy qua các handler đã xác thực.",
+      "aliases": [],
+      "audience": [
+        "admin"
+      ],
+      "capabilities": [
+        "analytics.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/support.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "'/api/admin/support/transfers/:id'"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/support.js",
+        "locator": "'/api/admin/support/transfers/:id'",
+        "line": 398,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "gitBlobSha256": "f78f90503d44bcca7a69563eb2e3f84961a1d2271190513b02d23f75a6097b4c",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "admin-agent",
+      "title": "Agent và telemetry",
+      "topic": "admin",
+      "content": "Quản trị Agent cần quyền Admin. Không cung cấp khóa hoặc mã xác thực qua trợ lý.",
+      "aliases": [],
+      "audience": [
+        "admin"
+      ],
+      "capabilities": [
+        "analytics.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/agentMonitoring.js",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "locator": "const admin = auth.middleware('admin');"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/agentMonitoring.js",
+        "locator": "const admin = auth.middleware('admin');",
+        "line": 56,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "7006ef6e2c45466e94c88297156a901ff04f5c433fcee60eff65e277f5436066",
+        "gitBlobSha256": "7006ef6e2c45466e94c88297156a901ff04f5c433fcee60eff65e277f5436066",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "transfer-time",
+      "title": "Thời gian đã mua khi chuyển máy",
+      "topic": "transfer",
+      "content": "Khi Admin chuyển thành công một phiên còn hoạt động, hệ thống giữ mã phiên, giá đã lưu và mốc hết hạn của phiên. Chuyển máy không tạo lại thời lượng đã mua. Đồng hồ vẫn theo mốc hết hạn của máy chủ, chưa có quy tắc tự bù thời gian chờ hoặc thời gian máy lag. Nếu cần hỗ trợ phần chờ, hãy trao đổi với Admin.",
+      "aliases": [
+        "đổi chỗ mất thời gian đã mua",
+        "chuyển máy giữ giờ",
+        "máy bị lag đổi ghế",
+        "thời lượng sau chuyển máy",
+        "doi may co mat gio"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "backend/src/db/sessions.js",
+        "locator": "UPDATE sessions SET machine_id = ? WHERE session_id = ?",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "backend/src/db/sessions.js",
+        "locator": "UPDATE sessions SET machine_id = ? WHERE session_id = ?",
+        "line": 232,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "f3eabf2baa089a73cab78d5bbf255169a7e3fc2dc710d6cc2fc1f0cbee856343",
+        "gitBlobSha256": "f3eabf2baa089a73cab78d5bbf255169a7e3fc2dc710d6cc2fc1f0cbee856343",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "services-overview",
+      "title": "Các dịch vụ và hỗ trợ của NetControl",
+      "topic": "general",
+      "content": "NetControl hỗ trợ sử dụng máy và gói giờ chơi, xem cấu hình và giá máy, đặt đồ ăn đồ uống trong mục Dịch vụ, kiểm tra đơn của mình, hướng dẫn thanh toán DEMO, báo lỗi thiết bị và nhắn nhân viên trong mục Hỗ trợ. Đổi máy và gia hạn đi qua yêu cầu được kiểm tra theo phiên. Menu và giá hiện tại lấy từ danh mục hệ thống.",
+      "aliases": [
+        "ở đây có những dịch vụ gì",
+        "dịch vụ phòng máy",
+        "có phục vụ gì",
+        "giới thiệu dịch vụ",
+        "quan co dich vu nao"
+      ],
+      "audience": [
+        "customer",
+        "admin"
+      ],
+      "capabilities": [
+        "public.read"
+      ],
+      "enabled": true,
+      "source": {
+        "file": "frontend/src/pages/ClientPage.jsx",
+        "locator": "{panel('orders', <OrderPanel",
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7"
+      },
+      "authorityType": "implemented-guidance",
+      "evidence": {
+        "file": "frontend/src/pages/ClientPage.jsx",
+        "locator": "{panel('orders', <OrderPanel",
+        "line": 98,
+        "revision": "44b2f20116f37f0ddfe18e9db1cabe36549faed7",
+        "sha256": "3270aa31340126b3b3e78e55fdd29e289139813a610fb78829f6deeefd071fee",
+        "gitBlobSha256": "1ed7fe8ec4bf26d494227857dd428c2a8056d0974742d4d6fe34277fea5a4dc6",
+        "verification": "source-file-hash-and-locator-checked",
+        "revisionVerification": "git-blob-match-normalized-line-endings"
+      },
+      "review": {
+        "status": "source-checked-human-review-pending",
+        "humanApproved": false,
+        "reviewedAt": "2026-11-29T00:00:00.000Z"
+      }
+    }
+  ]
+}

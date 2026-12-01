@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "status": "human-policy-decision-pending",
+  "retrievable": false,
+  "description": "Unanswered business-policy questions. This registry is excluded from the runtime knowledge artifact and is not a published FAQ or an approval record.",
+  "entries": [
+    {
+      "id": "P-UPGRADE-FEE",
+      "topic": "transfer",
+      "question": "Khi khách đang có phiên chuyển sang máy hạng/giá gói khác, có thu thêm hoặc hoàn/đối trừ chênh lệch không? Nếu có, định nghĩa hạng, căn cứ giá, công thức, thời gian dùng để tính, cách làm tròn, ngoại lệ, cách thông báo/chấp thuận và bằng chứng thu/hoàn là gì? Ai có thẩm quyền quyết định và ai thực hiện?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-LAG-COMPENSATION",
+      "topic": "incident",
+      "question": "Có bù thời gian/giá trị cho lag, mất mạng, lỗi ngoại vi hoặc thời gian chờ đổi máy không? Điều kiện xác minh, thời điểm bắt đầu/kết thúc đo, người xác minh, hình thức bù, giới hạn và xử lý tranh chấp là gì? Thời gian khách rời ghế trong lúc chờ có được tính khác không?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-REFUND",
+      "topic": "payment",
+      "question": "Những trường hợp nào được hoàn/đối trừ (đơn đã hủy nhưng paid, chuyển thừa/thiếu/nhầm, chuyển sau hết hạn, chuyển trùng, gia hạn không áp dụng, dịch vụ lỗi)? Cần bằng chứng gì, ai được duyệt/thực hiện, hoàn bằng cách nào, số tiền/cách tính và hạn xử lý nào được cam kết? Cách lưu audit và xác nhận với khách ra sao?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-RESTROOM",
+      "topic": "general",
+      "question": "Nhà vệ sinh ở vị trí nào đối với từng khu/chi nhánh, lối đi được xác nhận, điều kiện sử dụng/tiếp cận và nguồn thông tin khi bố trí thay đổi là gì? Có cần chỉ nhân viên trực tiếp hướng dẫn trong trường hợp nào không?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-TRANSFER-CHOICE",
+      "topic": "transfer",
+      "question": "Ngoài các guard bắt buộc đang có, khách có thể xin đổi vì sở thích, đổi khu, ghép nhóm hoặc lỗi thiết bị trong những trường hợp nào? Có quy tắc ưu tiên, tần suất, giới hạn loại máy hoặc cách giải thích từ chối nào được duyệt? Nếu không có ghế phù hợp thì quy trình nhân viên là gì?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-SESSION-EARLY-END",
+      "topic": "session",
+      "question": "Khi khách xin kết thúc sớm, logout, rời máy tạm thời hoặc không quay lại, giờ còn được xử lý thế nào? Có bảo lưu/chuyển đổi/hoàn tiền không; điều kiện, thời hạn, người xác nhận và bằng chứng là gì?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-SERVICE-SLA",
+      "topic": "staff",
+      "question": "Có khung giờ hỗ trợ và thời gian mục tiêu/cam kết cho tiếp nhận chat, kiểm tra máy, duyệt chuyển máy, giao món, đối chiếu và xử lý hoàn không? Cách thông báo chậm trễ/escalation, ngoại lệ và người chịu trách nhiệm là gì?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-KB-APPROVAL-OWNER",
+      "topic": "general",
+      "question": "Chủ thể nào được xác nhận từng nhóm quy định; ai review source, ai duyệt nghiệp vụ và ai công bố KB/FAQ? Cần hồ sơ, revision, ngày hiệu lực, phạm vi, xử lý version cũ/mâu thuẫn và chu kỳ rà soát nào? Ai cập nhật khi Main đổi code hoặc dữ liệu thực địa thay đổi?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-GROUP-BOOKING",
+      "topic": "machine",
+      "question": "Quán có nhận giữ ghế/đặt nhóm/đặt trước không; kênh xác nhận, thời hạn giữ, cọc/hủy, tiêu chí ghế kề nhau thực tế, người xác minh và cách xử lý thiếu chỗ là gì? Nếu chỉ gợi ý hiện trạng, cần dùng cách diễn đạt nào để khách hiểu chưa giữ chỗ?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-PRICING-UNIT",
+      "topic": "machine",
+      "question": "Bảng gói/giá nào là nguồn thương mại chính thức, áp dụng ở phạm vi nào và do ai công bố? Có bán tuyến tính theo giờ/lẻ phút hay chỉ theo gói; cách làm tròn, khuyến mại, phụ thu và đơn vị tiền là gì? Mức giá mẫu cần đổi nhãn hoặc thay bằng dữ liệu được xác nhận ở bước triển khai nào?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    },
+    {
+      "id": "P-PAYMENT-LIVE-ROLLOUT",
+      "topic": "payment",
+      "question": "Nếu sau này triển khai thu thật, ai xác nhận cấu hình nhận tiền đúng, phạm vi được bật, quy trình đối chiếu thủ công, audit, kênh hỗ trợ giao dịch và điều kiện nghiệm thu nào phải hoàn tất? Cần cập nhật những hướng dẫn DEMO nào theo đúng mode giao dịch để khách không nhầm? Ai cấp ủy quyền triển khai cụ thể?",
+      "status": "human-policy-decision-pending",
+      "humanApproved": false,
+      "enabled": false,
+      "retrievable": false,
+      "decision": null
+    }
+  ]
+}

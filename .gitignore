@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+.backups/
+.local/
+*.log
+*.tmp
+*.doc
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db

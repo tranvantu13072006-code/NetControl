@@ -1,0 +1,2 @@
+# Menu illustrations
+Original vector illustrations authored for NetControl, 2026. No third-party photos, logos, fonts or CDN assets. Project owner may use/modify/distribute these SVGs under CC0-1.0. Product brand names identify the menu items; can illustrations are generic and do not reproduce brand logos. These are illustrations, not photographs or application QA screenshots. All menu prices are sample data, not verified market prices.

@@ -1,0 +1,25 @@
+.support-customer,.support-desk { display:grid; gap:10px; padding:12px; margin-bottom:12px; }
+.support-customer { border:1px solid var(--border); border-radius:10px; }
+.support-customer h4,.support-desk h2,.support-card p { margin:0; }
+.support-action-grid,.support-desk-grid,.support-candidates { display:grid; gap:8px; }
+.support-action-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); }
+.support-desk-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); }
+.support-candidates { grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr)); list-style:none; margin:0; padding:0; }
+.support-card { display:grid; gap:6px; align-content:start; border:1px solid var(--border); border-radius:8px; padding:10px; overflow-wrap:anywhere; }
+.support-card small,.support-conversation-status { color:var(--muted); }
+.support-feedback { margin:0; padding:8px 10px; border-inline-start:3px solid var(--accent); background:var(--accent-soft); border-radius:5px; overflow-wrap:anywhere; }
+.support-hold { color:var(--ops-amber); font-weight:600; }
+.support-incident[data-incident-state="INSPECTING"] .support-hold { color:var(--ops-red); }
+.support-actions { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.support-card label,.support-faq-form label { display:grid; min-width:0; gap:4px; }
+.support-faq-form { display:grid; gap:7px; max-width:540px; padding-block:8px; }
+.support-faq-form label:has(input[type="checkbox"]) { display:flex; align-items:center; }
+.support-customer details summary,.support-desk details summary { cursor:pointer; }
+.support-customer :is(input,select),.support-card input { min-width:0; max-width:100%; }
+.support-marker { color:var(--ops-amber,#f4c375); font-weight:800; }
+.mc-node .mc-operation-pin { position:absolute; bottom:3px; left:5px; font-size:15px; }
+[data-operational-state="INSPECTING"] .support-marker { color:var(--ops-red,#ffa6a9); }
+.mc-inspector .support-incident { margin-top:10px; }
+@media (min-width: 651px) {
+  [data-theme="admin"]:has([data-section="messages"] :is(.chat-form,.support-card,.support-faq-form):focus-within) .notify-toasts { visibility:hidden; }
+}
